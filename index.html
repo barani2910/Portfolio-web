@@ -136,6 +136,18 @@
     animation: fadeUp 0.8s 0.4s forwards;
   }
 
+  .hero-avatar {
+    width: 200px;
+    height: 200px;
+    border-radius: 999px;
+    object-fit: cover;
+    border: 4px solid var(--card);
+    box-shadow: 0 14px 40px rgba(0,0,0,0.6);
+    margin-bottom: 1.6rem;
+    opacity: 0;
+    animation: fadeUp 0.8s 0.2s forwards;
+  }
+
   .hero-name span {
     color: transparent;
     -webkit-text-stroke: 1.5px var(--accent2);
@@ -702,6 +714,7 @@
     body { cursor: auto; }
     .cursor, .cursor-trail { display: none; }
     footer { padding: 2rem 1.5rem; }
+    .hero-avatar { width: 120px; height: 120px; }
   }
 </style>
 </head>
@@ -727,6 +740,10 @@
 <!-- HERO -->
 <section id="hero">
   <div class="hero-tag">&#47;&#47; Available for opportunities</div>
+  <picture>
+    <source srcset="assets/barani.jpeg" type="image/jpeg">
+    <img src="assets/barani.svg" alt="Baranidharan M" class="hero-avatar">
+  </picture>
   <h1 class="hero-name">Barani<br><span>dharan</span></h1>
   <p class="hero-title">Full Stack Developer &nbsp;·&nbsp; NEC, Kovilpatti</p>
   <p class="hero-desc">
@@ -735,7 +752,7 @@
   <div class="hero-cta">
     <a href="mailto:baranidharanm2910@gmail.com" class="btn btn-primary">Get In Touch →</a>
     <a href="https://github.com/barani2910" target="_blank" class="btn btn-outline">GitHub ↗</a>
-    <a href="https://linkedin.com/in/baranidharan-m" target="_blank" class="btn btn-outline">LinkedIn ↗</a>
+    <a href="https://linkedin.com/in/baranidharan-m-" target="_blank" class="btn btn-outline">LinkedIn ↗</a>
   </div>
   <div class="hero-stats">
     <div>
@@ -793,7 +810,7 @@
         </li>
         <li>
           <span class="contact-icon">in</span>
-          <a href="https://linkedin.com/in/baranidharan-m" target="_blank">Baranidharan M</a>
+          <a href="https://linkedin.com/in/baranidharan-m-" target="_blank">Baranidharan M</a>
         </li>
         <li>
           <span class="contact-icon">⚡</span>
@@ -985,7 +1002,7 @@
     <div class="footer-links">
       <a href="mailto:baranidharanm2910@gmail.com">Email</a>
       <a href="https://github.com/barani2910" target="_blank">GitHub</a>
-      <a href="https://linkedin.com/in/baranidharan-m" target="_blank">LinkedIn</a>
+      <a href="https://linkedin.com/in/baranidharan-m-" target="_blank">LinkedIn</a>
       <a href="https://leetcode.com/barani_2910" target="_blank">LeetCode</a>
     </div>
     <p class="footer-copy">© 2026 Baranidharan M · Full Stack Developer · Kovilpatti</p>
